@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية | Privacy Policy - Bli Chat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0D0D0F;
+      --card-bg: #16161B;
+      --border-gold: rgba(212, 175, 55, 0.25);
+      --gold-primary: #D4AF37;
+      --gold-light: #F9E076;
+      --mint-accent: #00D2B8;
+      --text-main: #F3F4F6;
+      --text-muted: #9CA3AF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: 'Cairo', 'Poppins', sans-serif;
+      line-height: 1.8;
+      padding: 20px;
+      background-image: radial-gradient(circle at top center, rgba(108, 43, 217, 0.15), transparent 55%);
+    }
+
+    body[dir="ltr"] {
+      font-family: 'Poppins', 'Cairo', sans-serif;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      background: linear-gradient(145deg, #1A1A22, #121216);
+      border: 1px solid var(--border-gold);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-badge {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #2D1B69, #111116);
+      border: 1.5px solid var(--gold-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 24px;
+      color: var(--mint-accent);
+      box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+    }
+
+    .brand-title h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, var(--gold-light), var(--gold-primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-title p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .lang-btn {
+      background: linear-gradient(135deg, var(--mint-accent), #00A896);
+      color: #091312;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .lang-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0, 210, 184, 0.35);
+    }
+
+    /* Main Content Card */
+    .policy-card {
+      background-color: var(--card-bg);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+    }
+
+    .last-updated {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.12);
+      color: var(--gold-light);
+      border: 1px solid var(--border-gold);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 20px;
+    }
+
+    .intro {
+      color: #D1D5DB;
+      margin-bottom: 28px;
+      font-size: 1.02rem;
+    }
+
+    section {
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      color: var(--gold-light);
+      font-size: 1.2rem;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 20px;
+      background: var(--mint-accent);
+      border-radius: 4px;
+    }
+
+    p {
+      color: #D1D5DB;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-inline-start: 22px;
+      color: #D1D5DB;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    li strong {
+      color: #FFFFFF;
+    }
+
+    .contact-box {
+      background: rgba(0, 210, 184, 0.06);
+      border: 1px solid rgba(0, 210, 184, 0.25);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-top: 12px;
+    }
+
+    .contact-box a {
+      color: var(--mint-accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 24px;
+      padding-bottom: 20px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      .policy-card {
+        padding: 22px 18px;
+      }
+      header {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-badge">B</div>
+        <div class="brand-title">
+          <h1 id="header-title">بيلي شات - Bli Chat</h1>
+          <p id="header-subtitle">سياسة الخصوصية وحماية البيانات</p>
+        </div>
+      </div>
+      <button class="lang-btn" onclick="toggleLanguage()" id="lang-toggle">English</button>
+    </header>
+
+    <!-- ARABIC VERSION -->
+    <main class="policy-card" id="content-ar">
+      <span class="last-updated">تاريخ آخر تحديث: 10 ديسمبر 2026</span>
+      <p class="intro">
+        نحن في فريق <strong>Bli Chat (بيلي شات)</strong> نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية. توضح سياسة الخصوصية هذه كيفية جمع معلوماتك واستخدامها وحمايتها عند استخدامك لتطبيق <strong>Bli Chat</strong> وخدماتنا المرتبطة به.
+      </p>
+
+      <section>
+        <h2>1. المعلومات التي نقوم بجمعها</h2>
+        <ul>
+          <li><strong>بيانات الحساب والتسجيل:</strong> عند تسجيل الدخول عبر حساب Google أو الطرق المتاحة الأخرى، نجمع اسم العرض، عنوان البريد الإلكتروني، الصورة الشخصية، ومعرّف المستخدم الخاص بك داخل التطبيق (User ID)، بالإضافة إلى البيانات الاختيارية مثل البلد والجنس وتاريخ الميلاد.</li>
+          <li><strong>البيانات الصوتية والمحتوى المباشر (الميكروفون والكاميرا):</strong> يتطلب التطبيق الوصول إلى <strong>الميكروفون</strong> لتمكينك من التحدث في غرف الدردشة الصوتية المباشرة وإرسال الرسائل الصوتية، والوصول إلى <strong>الكاميرا أو معرض الصور</strong> عند رغبتك في تغيير صورتك الشخصية أو مشاركة الصور في الدردشة واللحظات. يتم نقل البث الصوتي المباشر بشكل مشفر عبر مزودي خدمة البث الصوتي (Agora RTC) ولا يتم تخزين المحادثات الصوتية المباشرة على خوادمنا بشكل دائم إلا لأغراض الإشراف والأمان عند الإبلاغ عن مخالفة.</li>
+          <li><strong>الرسائل النصية والمحتوى التفاعلي:</strong> نجمع ونخزن الرسائل النصية داخل الغرف أو المحادثات الخاصة، والتفاعلات، وسجلات الهدايا الافتراضية لضمان تسليمها وعرضها بشكل صحيح.</li>
+          <li><strong>بيانات المعاملات والمحفظة الافتراضية:</strong> نحتفظ بسجل لعمليات شحن الكوينز (Gold Coins)، استبدال عملات اللعبة، رصيد الماس (Diamonds) للمضيفين، وسجلات إرسال واستلام الهدايا الافتراضية وتقدم المستويات (VIP/Wealth). تتم معالجة عمليات الدفع المالي عبر بوابات الدفع المعتمدة مثل Google Pay وبطاقات الدفع، ولا نقوم بتخزين أرقام بطاقاتك الائتمانية الكاملة على خوادمنا.</li>
+          <li><strong>البيانات التقنية ومعلومات الجهاز:</strong> نوع الجهاز، نظام التشغيل، عنوان بروتوكول الإنترنت (IP)، معرّف الجهاز الفريد، وسجلات الأعطال لتحسين الأداء ومنع الاحتيال أو الحسابات الوهمية.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. كيف نستخدم معلوماتك؟</h2>
+        <ul>
+          <li>تشغيل وصيانة غرف الدردشة الصوتية المباشرة، تحديات الـ PK، والألعاب التفاعلية.</li>
+          <li>إدارة حسابك، رصيدك من العملات الافتراضية، ومكافآت المضيفين والوكالات.</li>
+          <li>تخصيص تجربتك داخل التطبيق وعرض الغرف والفعاليات المناسبة لمنطقتك.</li>
+          <li>تعزيز الأمان ومكافحة الاحتيال، ومنع المحتوى المسيء أو المخالف لشروط الاستخدام.</li>
+          <li>إرسال إشعارات تقنية وتحديثات حول الحساب، الهدايا، أو الرسائل الجديدة.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. مشاركة البيانات مع أطراف ثالثة</h2>
+        <p>نحن لا نبيع بياناتك الشخصية لأي طرف ثالث. قد نشارك بعض البيانات التقنية المحدودة فقط مع:</p>
+        <ul>
+          <li><strong>مزودي البنية التحتية والخدمات التقنية:</strong> مثل خدمات البث الصوتي الفوري (Agora RTC)، وخدمات المصادقة والاستضافة السحابية (Google Firebase / Cloud) اللازمة لتشغيل التطبيق.</li>
+          <li><strong>بوابات الدفع المعتمدة:</strong> لإتمام عمليات الشراء داخل التطبيق بأمان.</li>
+          <li><strong>الجهات القانونية:</strong> في حال وجود طلب قانوني رسمي يلزمنا بذلك لحماية حقوق المستخدمين أو سلامة المنصة.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. خصوصية الأطفال (حماية القاصرين)</h2>
+        <p>
+          تطبيق <strong>Bli Chat</strong> مخصص للمستخدمين الذين تبلغ أعمارهم <strong>18 عاماً فأكثر</strong> (أو السن القانوني المعمول به في بلدك). نحن لا نجمع عن قصد أي بيانات شخصية من الأطفال دون السن القانوني. في حال اكتشاف حساب يعود لقاصر، سيتم إغلاق الحساب وحذف بياناته فوراً.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. أمان البيانات والاحتفاظ بها</h2>
+        <p>
+          نستخدم بروتوكولات تشفير قياسية (SSL/TLS) لحماية نقل البيانات بين جهازك وخوادمنا، ونطبق ضوابط وصول صارمة لحماية قواعد البيانات. نحتفظ ببياناتك طالما أن حسابك نشط، أو حسب الحاجة لتقديم الخدمات والامتثال للالتزامات القانونية.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. حقوقك والتحكم ببياناتك (حذف الحساب)</h2>
+        <ul>
+          <li>الوصول إلى بيانات ملفك الشخصي وتعديلها في أي وقت من داخل التطبيق.</li>
+          <li>التحكم في أذونات الميكروفون والكاميرا والإشعارات من إعدادات جهازك.</li>
+          <li><strong>طلب حذف الحساب والبيانات:</strong> يمكنك طلب حذف حسابك وجميع بياناتك المرتبطة به نهائياً من خلال قسم <strong>"الإعدادات &gt; أمن الحساب"</strong> داخل التطبيق، أو عبر مراسلتنا مباشرة، وسيتم تنفيذ الحذف خلال مدة أقصاها 30 يوماً.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. التعديلات على سياسة الخصوصية</h2>
+        <p>
+          قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر لتواكب التطورات التقنية أو القانونية. سيتم إشعارك بأي تغييرات جوهرية عبر إشعار داخل التطبيق أو تحديث تاريخ "آخر تحديث" في أعلى هذه الصفحة.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. اتصل بنا</h2>
+        <p>إذا كانت لديك أي استفسارات أو طلبات تتعلق بسياسة الخصوصية أو حذف البيانات، يرجى التواصل معنا عبر:</p>
+        <div class="contact-box">
+          <p><strong>البريد الإلكتروني للدعم:</strong> <a href="mailto:support@blichat.app">support@blichat.app</a></p>
+          <p style="margin-bottom: 0;"><strong>معرّف التواصل الرسمي:</strong> @EstJo3</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ENGLISH VERSION -->
+    <main class="policy-card hidden" id="content-en">
+      <span class="last-updated">Last Updated: December 10, 2026</span>
+      <p class="intro">
+        At <strong>Bli Chat</strong>, we respect your privacy and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, and safeguard your information when you use the <strong>Bli Chat</strong> mobile application and related services.
+      </p>
+
+      <section>
+        <h2>1. Information We Collect</h2>
+        <ul>
+          <li><strong>Account & Registration Information:</strong> When you sign in using Google Sign-In or other supported methods, we collect your display name, email address, profile picture, in-app User ID, and optional profile details such as country, gender, and date of birth.</li>
+          <li><strong>Audio & Live Media Permissions (Microphone & Camera):</strong> The app requires <strong>Microphone</strong> access to allow you to speak in live voice chat rooms and send voice messages, and <strong>Camera/Gallery</strong> access when you choose to update your avatar or share images in chat and moments. Real-time voice streams are transmitted securely via Agora RTC and are not permanently stored on our servers except as required for safety moderation upon abuse reports.</li>
+          <li><strong>Messages & Interactive Content:</strong> We process and store text messages in rooms and private chats, interactions, and virtual gift records to ensure reliable delivery and display.</li>
+          <li><strong>Virtual Wallet & Transaction Records:</strong> We maintain records of Gold Coin top-ups, Game Chip exchanges, Host Diamond balances, virtual gift history, and VIP/Wealth level progression. Payments are processed securely through authorized payment gateways (such as Google Pay and card processors); we do not store full credit card numbers on our servers.</li>
+          <li><strong>Technical & Device Information:</strong> Device model, operating system version, IP address, unique device identifiers, and crash logs used to optimize performance and prevent fraud or spam accounts.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. How We Use Your Information</h2>
+        <ul>
+          <li>Operate and maintain live voice chat rooms, PK battles, and interactive social mini-games.</li>
+          <li>Manage your account, virtual currency balances, and host/agency rewards.</li>
+          <li>Personalize your experience and display rooms and events relevant to your region.</li>
+          <li>Enhance platform safety, prevent fraud, and enforce our Terms of Service.</li>
+          <li>Send service notifications regarding your account, gifts, or direct messages.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Data Sharing with Third Parties</h2>
+        <p>We do not sell your personal data to third parties. We may share limited technical data strictly with:</p>
+        <ul>
+          <li><strong>Infrastructure & Service Providers:</strong> Such as Agora RTC for real-time audio streaming and Google Firebase / Cloud services for authentication and hosting.</li>
+          <li><strong>Authorized Payment Processors:</strong> To securely complete in-app purchases.</li>
+          <li><strong>Legal Authorities:</strong> When required by applicable law or valid legal process to protect user safety and platform integrity.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Children's Privacy</h2>
+        <p>
+          <strong>Bli Chat</strong> is intended strictly for users aged <strong>18 years and older</strong> (or the age of majority in your jurisdiction). We do not knowingly collect personal data from minors. If we become aware that an account belongs to a minor, it will be terminated and its data deleted immediately.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Data Security & Retention</h2>
+        <p>
+          We use industry-standard encryption protocols (SSL/TLS) to protect data in transit and strict access controls to safeguard our databases. We retain your data for as long as your account remains active or as needed to provide services and comply with legal obligations.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Your Rights & Account Deletion</h2>
+        <ul>
+          <li>Access and edit your profile information anytime within the application.</li>
+          <li>Manage microphone, camera, and notification permissions through your device settings.</li>
+          <li><strong>Account & Data Deletion Request:</strong> You may permanently delete your account and associated personal data via <strong>"Settings &gt; Account Security"</strong> inside the app, or by contacting our support team. Deletion requests are processed within 30 days.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy periodically to reflect technical or legal updates. Significant changes will be communicated via an in-app notice or by updating the "Last Updated" date at the top of this page.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Contact Us</h2>
+        <p>If you have any questions or requests regarding this Privacy Policy or data deletion, please contact us at:</p>
+        <div class="contact-box">
+          <p><strong>Support Email:</strong> <a href="mailto:support@blichat.app">support@blichat.app</a></p>
+          <p style="margin-bottom: 0;"><strong>Official Handle:</strong> @EstJo3</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Bli Chat (بيلي شات). All Rights Reserved.
+    </footer>
+  </div>
+
+  <script>
+    let currentLang = 'ar';
+    function toggleLanguage() {
+      const html = document.documentElement;
+      const body = document.body;
+      const arContent = document.getElementById('content-ar');
+      const enContent = document.getElementById('content-en');
+      const btn = document.getElementById('lang-toggle');
+      const title = document.getElementById('header-title');
+      const subtitle = document.getElementById('header-subtitle');
+
+      if (currentLang === 'ar') {
+        currentLang = 'en';
+        html.lang = 'en';
+        html.dir = 'ltr';
+        body.dir = 'ltr';
+        arContent.classList.add('hidden');
+        enContent.classList.remove('hidden');
+        btn.textContent = 'العربية';
+        title.textContent = 'Bli Chat - بيلي شات';
+        subtitle.textContent = 'Privacy Policy & Data Protection';
+      } else {
+        currentLang = 'ar';
+        html.lang = 'ar';
+        html.dir = 'rtl';
+        body.dir = 'rtl';
+        enContent.classList.add('hidden');
+        arContent.classList.remove('hidden');
+        btn.textContent = 'English';
+        title.textContent = 'بيلي شات - Bli Chat';
+        subtitle.textContent = 'سياسة الخصوصية وحماية البيانات';
+      }
+    }
+  </script>
+</body>
+</html>
